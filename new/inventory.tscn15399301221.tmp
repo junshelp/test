@@ -1,0 +1,73 @@
+[gd_scene load_steps=5 format=3 uid="uid://xk18mn8m1q1j"]
+
+[ext_resource type="Script" uid="uid://crhghim13sh67" path="res://inventory.gd" id="1_psafj"]
+[ext_resource type="Texture2D" uid="uid://cu42ou2rimqlw" path="res://grid.png" id="2_5tt2m"]
+[ext_resource type="Script" uid="uid://bdtvtcxu75xl2" path="res://equipmentslot.gd" id="2_mrqgh"]
+[ext_resource type="Script" uid="uid://dciuymkd53fkc" path="res://grid_back_pack.gd" id="4_mrqgh"]
+
+[node name="Inventory" type="Control"]
+layout_mode = 3
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_psafj")
+
+[node name="InventoryBase" type="Panel" parent="."]
+layout_mode = 0
+offset_left = -555.0
+offset_top = -272.0
+offset_right = 447.0
+offset_bottom = 259.0
+
+[node name="Equipmentslot" type="Panel" parent="."]
+self_modulate = Color(0.194349, 0.194349, 0.194349, 1)
+offset_left = 101.0
+offset_top = -208.0
+offset_right = 418.0
+offset_bottom = 220.0
+script = ExtResource("2_mrqgh")
+
+[node name="HEAD" type="Panel" parent="Equipmentslot"]
+self_modulate = Color(0.0562916, 0.0562916, 0.0562916, 1)
+layout_mode = 0
+offset_left = 144.0
+offset_top = 9.0
+offset_right = 248.0
+offset_bottom = 82.0
+
+[node name="CHEST" type="Panel" parent="Equipmentslot"]
+self_modulate = Color(0.0562916, 0.0562916, 0.0562916, 1)
+layout_mode = 0
+offset_left = 137.0
+offset_top = 92.0
+offset_right = 258.0
+offset_bottom = 236.0
+
+[node name="LEGS" type="Panel" parent="Equipmentslot"]
+self_modulate = Color(0.0562916, 0.0562916, 0.0562916, 1)
+layout_mode = 0
+offset_left = 137.0
+offset_top = 244.0
+offset_right = 258.0
+offset_bottom = 388.0
+
+[node name="MAIN_HAND" type="Panel" parent="Equipmentslot"]
+self_modulate = Color(0.0562916, 0.0562916, 0.0562916, 1)
+layout_mode = 0
+offset_left = 31.0
+offset_top = 92.0
+offset_right = 125.0
+offset_bottom = 236.0
+
+[node name="GridBackPack" type="TextureRect" parent="."]
+self_modulate = Color(0.194349, 0.194349, 0.194349, 1)
+layout_mode = 0
+offset_left = -518.0
+offset_top = -206.0
+offset_right = -20.0
+offset_bottom = 97.0
+texture = ExtResource("2_5tt2m")
+script = ExtResource("4_mrqgh")
